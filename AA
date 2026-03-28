@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ekaparnika Tours & Travels | 24/7 Premium Cab Services</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        :root { --primary: #1a2a6c; --secondary: #f39c12; --light: #f8f9fa; --dark: #2c3e50; }
+        body { font-family: 'Segoe UI', sans-serif; margin: 0; color: var(--dark); scroll-behavior: smooth; }
+        
+        /* Navigation */
+        nav { background: var(--primary); padding: 15px 5%; display: flex; justify-content: space-between; align-items: center; position: sticky; top: 0; z-index: 1000; box-shadow: 0 2px 10px rgba(0,0,0,0.1); }
+        .logo { color: white; font-size: 1.4rem; font-weight: bold; }
+        nav ul { list-style: none; display: flex; margin: 0; }
+        nav ul li { margin-left: 20px; }
+        nav ul li a { color: white; text-decoration: none; font-size: 0.9rem; transition: 0.3s; }
+        nav ul li a:hover { color: var(--secondary); }
+
+        /* Page 1: Home (Hero) */
+        .hero { height: 80vh; background: linear-gradient(rgba(26, 42, 108, 0.7), rgba(26, 42, 108, 0.7)), url('https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=1350&q=80'); 
+                background-size: cover; background-position: center; display: flex; flex-direction: column; justify-content: center; align-items: center; color: white; text-align: center; }
+        .hero h1 { font-size: 3.5rem; margin: 0; }
+        .hero p { font-size: 1.2rem; margin: 15px 0; }
+
+        /* Page 2: About */
+        .section { padding: 80px 10%; text-align: center; }
+        .bg-light { background: var(--light); }
+
+        /* Page 3: Services (Grid) */
+        .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 25px; margin-top: 40px; }
+        .card { background: white; padding: 30px; border-radius: 10px; box-shadow: 0 5px 15px rgba(0,0,0,0.05); transition: 0.3s; border-bottom: 4px solid var(--primary); }
+        .card:hover { transform: translateY(-10px); }
+        .card i { font-size: 2.5rem; color: var(--secondary); margin-bottom: 15px; }
+
+        /* Page 4: Fleet Table */
+        table { width: 100%; border-collapse: collapse; margin-top: 30px; background: white; }
+        th, td { padding: 15px; border: 1px solid #ddd; text-align: center; }
+        th { background: var(--primary); color: white; }
+
+        /* Page 5: Query Form */
+        .form-container { max-width: 600px; margin: 0 auto; background: white; padding: 40px; border-radius: 10px; box-shadow: 0 10px 30px rgba(0,0,0,0.1); }
+        input, select, textarea { width: 100%; padding: 12px; margin: 10px 0; border: 1px solid #ccc; border-radius: 5px; }
+        .btn { background: var(--secondary); color: white; border: none; padding: 15px 30px; border-radius: 5px; cursor: pointer; font-weight: bold; width: 100%; font-size: 1rem; }
+
+        /* Footer */
+        footer { background: #111; color: white; padding: 40px 5%; text-align: center; }
+        .whatsapp-float { position: fixed; bottom: 20px; right: 20px; background: #25d366; color: white; width: 60px; height: 60px; border-radius: 50%; display: flex; justify-content: center; align-items: center; font-size: 30px; box-shadow: 2px 2px 10px rgba(0,0,0,0.2); }
+    </style>
+</head>
+<body>
+
+<nav>
+    <div class="logo">EKAPARNIKA TOURS</div>
+    <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#fleet">Our Fleet</a></li>
+        <li><a href="#contact">Contact</a></li>
+    </ul>
+</nav>
+
+<section id="home" class="hero">
+    <h1>Ekaparnika Tours & Travels</h1>
+    <p>Experienced Drivers | Clean Vehicles | Affordable Pricing</p>
+    <a href="#contact" class="btn" style="width: auto;">Ask for a Query</a>
+</section>
+
+<section id="about" class="section">
+    <h2>Welcome to Ekaparnika</h2>
+    <p style="max-width: 800px; margin: 0 auto;">We specialize in local city drives, outstations, and airport transfers. With 24/7 availability and a range of car variants, we ensure your journey is safe, comfortable, and budget-friendly.</p>
+</section>
+
+<section id="services" class="section bg-light">
+    <h2>Our Services</h2>
+    <div class="grid">
+        <div class="card">
+            <i class="fas fa-city"></i>
+            <h3>Local & Outstation</h3>
+            <p>Reliable per-km based billing for city and long-distance travel.</p>
+        </div>
+        <div class="card">
+            <i class="fas fa-plane"></i>
+            <h3>Airport Transfers</h3>
+            <p>Fixed charges for pickup and drop. No hidden costs or surge pricing.</p>
+        </div>
+        <div class="card">
+            <i class="fas fa-key"></i>
+            <h3>Self-Drive Rental</h3>
+            <p>Choose your favorite car and drive yourself with our flexible plans.</p>
+        </div>
+    </div>
+</section>
+
+<section id="fleet" class="section">
+    <h2>Our Fleet Variants</h2>
+    <table>
+        <thead>
+            <tr>
+                <th>Category</th>
+                <th>Models</th>
+                <th>Ideal For</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>Hatchback</td>
+                <td>Swift, WagonR</td>
+                <td>Budget City Travel</td>
+            </tr>
+            <tr>
+                <td>Sedan</td>
+                <td>Dzire, Etios</td>
+                <td>Airport & Business</td>
+            </tr>
+            <tr>
+                <td>SUV</td>
+                <td>Innova, Ertiga</td>
+                <td>Family & Outstation</td>
+            </tr>
+        </tbody>
+    </table>
+</section>
+
+<section id="contact" class="section bg-light">
+    <h2>Ask for a Query</h2>
+    <div class="form-container">
+        <form>
+            <input type="text" placeholder="Full Name" required>
+            <input type="tel" placeholder="Mobile Number" required>
+            <select>
+                <option>Select Service</option>
+                <option>Local Ride</option>
+                <option>Outstation</option>
+                <option>Airport Pickup/Drop</option>
+                <option>Self-Drive</option>
+            </select>
+            <textarea rows="4" placeholder="Your Message/Requirements"></textarea>
+            <button type="submit" class="btn">Submit Query</button>
+        </form>
+    </div>
+</section>
+
+<footer>
+    <p>&copy; 2026 Ekaparnika Tours & Travels. All Rights Reserved.</p>
+    <p>Contact: +91-XXXXX XXXXX | Email: info@ekaparnika.com</p>
+</footer>
+
+<a href="https://wa.me/YOUR_NUMBER" class="whatsapp-float" target="_blank">
+    <i class="fab fa-whatsapp"></i>
+</a>
+
+</body>
+</html>
